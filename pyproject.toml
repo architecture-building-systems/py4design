@@ -33,16 +33,18 @@ classifiers = [
 ]
 dependencies = [
     "lxml",
-    "pyshp", 
+    "pyshp",
     "numpy",
     "scipy",
     "sympy",
     "pycollada",
     "networkx",
     "scikit-learn",
-    "cvxopt",
     "matplotlib"
 ]
+
+[project.optional-dependencies]
+all = ["cvxopt"]
 
 [project.urls]
 Homepage = "https://github.com/chenkianwee/py4design"
