@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "py4design-cea"
-version = "0.32"
+version = "0.32.1"
 description = "Python Library for Rapid Development of Design Workflows"
 authors = [
     {name = "CHEN Kian Wee", email = "chenkianwee@gmail.com"}
